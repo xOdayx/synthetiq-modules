@@ -15,8 +15,9 @@ Date: 2026-12-10. Minimum app version: Synthetiq Books 1.7.0 (lowered from 2.5.5
 | Offline module test (71 assertions, fixtures, no network) | PASS |
 | Module running against the live Internet Archive (in a desktop browser, with a plain `fetch` bridge) | PASS: search, all four home feeds, details, tracks and audio URLs for three items (public domain, CC BY-NC-SA, CC BY-NC-ND with 487 tracks); every audio URL answered HTTP 200 `audio/mpeg` |
 | Native Books validator | UNVERIFIED, tool not available |
-| Install in Synthetiq Books (iOS / Android) | UNVERIFIED |
-| Playback, download, offline reopen | UNVERIFIED |
+| Install in Synthetiq Books | PASS (checked by the maintainer on a phone, 2026-12-10) |
+| Playback, seeking, next track | PASS (checked by the maintainer on a phone, 2026-12-10) |
+| Download and offline reopen | UNVERIFIED |
 
 ## Known limits
 - Track titles come from each file's title tag; when many files share one tag
