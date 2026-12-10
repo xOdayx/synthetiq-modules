@@ -1,0 +1,48 @@
+{
+  "allowedHosts": [
+    "www.gutenberg.org",
+    "gutenberg.org"
+  ],
+  "attribution": {
+    "author": "xOdayx",
+    "authorizationURL": "https://www.gutenberg.org/policy/robot_access.html",
+    "licenseName": "Project Gutenberg ebooks (rights shown per book; Project Gutenberg license kept with each book)",
+    "website": "https://www.gutenberg.org"
+  },
+  "baseURL": "https://www.gutenberg.org",
+  "capabilities": [
+    "search",
+    "details",
+    "chapters",
+    "text",
+    "discovery"
+  ],
+  "contentRating": "safe",
+  "contentType": "text",
+  "contractVersion": 1,
+  "entry": {
+    "path": "modules/project-gutenberg/index.js",
+    "sha256": "1b92bf4dfbee27b35ea249690466110110156515733e8f15eece6c8e227039aa"
+  },
+  "familyID": "xodayx-project-gutenberg",
+  "icon": {
+    "path": "modules/project-gutenberg/icon.png",
+    "sha256": "721daa2be28ba7049a0fec5159e4dc0ef90190d98437d3aeefbf318c8d8eb2d3"
+  },
+  "id": "xodayx-project-gutenberg",
+  "language": "multi",
+  "legacyIDs": [],
+  "limits": {
+    "cacheTTLSeconds": 1800,
+    "maxConcurrentRequests": 2,
+    "maxResponseBytes": 16777216,
+    "maxScriptBytes": 524288,
+    "timeoutMilliseconds": 30000
+  },
+  "minimumAppVersion": "1.0.0",
+  "name": "Project Gutenberg (Community)",
+  "releaseTrack": "beta",
+  "status": "active",
+  "universalLink": "https://github.com/xOdayx/synthetiq-modules/tree/main/modules/project-gutenberg",
+  "version": "0.1.0"
+}

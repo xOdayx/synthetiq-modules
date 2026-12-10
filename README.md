@@ -10,7 +10,8 @@ licensed content and official public APIs. No logins, keys or paywall bypass.
 
 | Module | Content | Source | Status |
 | --- | --- | --- | --- |
-| [Internet Archive Audio (Community)](modules/internet-archive-audio/) | Audiobooks, poetry, old-time radio | Internet Archive (public-domain and Creative Commons items only) | Testing, not released |
+| [Internet Archive Audio (Community)](modules/internet-archive-audio/) | Audiobooks, poetry, old-time radio | Internet Archive (public-domain and Creative Commons items only) | Beta, works in Books |
+| [Project Gutenberg (Community)](modules/project-gutenberg/) | Ebooks (text) | Project Gutenberg catalog and plain-text ebooks | Testing, not released |
 
 ## Add to Synthetiq Books
 

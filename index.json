@@ -20,6 +20,26 @@
       "status": "active",
       "version": "0.1.1",
       "sortPriority": 1
+    },
+    {
+      "contentRating": "safe",
+      "contentType": "text",
+      "familyID": "xodayx-project-gutenberg",
+      "icon": {
+        "path": "modules/project-gutenberg/icon.png",
+        "sha256": "721daa2be28ba7049a0fec5159e4dc0ef90190d98437d3aeefbf318c8d8eb2d3"
+      },
+      "id": "xodayx-project-gutenberg",
+      "language": "multi",
+      "manifest": {
+        "path": "modules/project-gutenberg/manifest.json",
+        "sha256": "245c9990770a1ee4d989016fb0153a00adf430651302beb9f976252b51d9c894"
+      },
+      "name": "Project Gutenberg (Community)",
+      "releaseTrack": "beta",
+      "status": "active",
+      "version": "0.1.0",
+      "sortPriority": 2
     }
   ],
   "repository": {
