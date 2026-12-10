@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetiq Books Modules made by xOdayx</title>
+<meta name="description" content="Free community modules for Synthetiq Books: Internet Archive Audio and Project Gutenberg. Add one link and Books keeps them up to date.">
+<link rel="icon" href="modules/project-gutenberg/icon.png">
+<style>
+  :root { color-scheme: light dark; --bg:#f7f6f3; --fg:#1d1c1a; --muted:#6b6862; --card:#fff; --line:#e4e1da; --accent:#7a2028; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#131211; --fg:#eeebe6; --muted:#a39f97; --card:#1e1c1a; --line:#2f2c29; --accent:#e0848c; --accent-fg:#1d0c0e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.15; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .lead { color: var(--muted); margin: 0 0 32px; font-size: 1.05rem; }
+  .add { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-bottom: 40px; }
+  .add h2 { font-size: 1.15rem; margin: 0 0 12px; }
+  .link-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: stretch; margin-bottom: 16px; }
+  .link-row code { flex: 1 1 260px; display: flex; align-items: center; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: .92rem; word-break: break-all; }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 10px; padding: 10px 18px; background: var(--accent); color: var(--accent-fg); cursor: pointer; }
+  button:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+  ol { margin: 0; padding-left: 1.3em; }
+  ol li { margin: 4px 0; }
+  .note { color: var(--muted); font-size: .9rem; margin: 14px 0 0; }
+  h2.section { font-size: 1.15rem; margin: 0 0 14px; }
+  .modules { display: grid; gap: 12px; }
+  .module { display: flex; gap: 16px; align-items: flex-start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; }
+  .module img { width: 56px; height: 56px; border-radius: 12px; flex: none; }
+  .module h3 { margin: 0 0 2px; font-size: 1.05rem; }
+  .meta { color: var(--muted); font-size: .88rem; margin: 0 0 6px; }
+  .module p { margin: 0 0 6px; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 44px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetiq Books Modules made by xOdayx</h1>
+  <p class="lead">Free community sources for Synthetiq Books, built only from legal, openly available content.</p>
+
+  <section class="add" aria-labelledby="add-title">
+    <h2 id="add-title">Add all modules to Synthetiq Books</h2>
+    <div class="link-row">
+      <code id="source-link">https://github.com/xOdayx/synthetiq-modules</code>
+      <button type="button" id="copy">Copy link</button>
+    </div>
+    <ol>
+      <li>In Synthetiq Books, open <strong>Settings</strong>, then <strong>Sources</strong>.</li>
+      <li>Choose <strong>Add Source Link</strong> and paste the link.</li>
+      <li>Open <strong>Extensions</strong> and install the modules you want.</li>
+    </ol>
+    <p class="note">You only add the link once. New modules and fixes appear in Books automatically when you check for updates.</p>
+  </section>
+
+  <h2 class="section">Modules</h2>
+  <div class="modules" id="modules">
+    <article class="module">
+      <img src="modules/internet-archive-audio/icon.png" alt="">
+      <div>
+        <h3>Internet Archive Audio</h3>
+        <p class="meta">Audio · audiobooks, poetry and old-time radio</p>
+        <p>About 6,400 public-domain and Creative Commons recordings from the Internet Archive, with each item's license shown.</p>
+        <a href="https://github.com/xOdayx/synthetiq-modules/tree/main/modules/internet-archive-audio">Details</a>
+      </div>
+    </article>
+    <article class="module">
+      <img src="modules/project-gutenberg/icon.png" alt="">
+      <div>
+        <h3>Project Gutenberg</h3>
+        <p class="meta">Text · ebooks</p>
+        <p>Over 75,000 free ebooks from Project Gutenberg, split into chapters for easy reading.</p>
+        <a href="https://github.com/xOdayx/synthetiq-modules/tree/main/modules/project-gutenberg">Details</a>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    Community modules by xOdayx. Not made or endorsed by Synthetiq, the Internet Archive or Project Gutenberg.
+    Module code is MIT licensed; books and recordings keep their own rights, shown in the app.
+    · <a href="https://github.com/xOdayx/synthetiq-modules">Source on GitHub</a>
+  </footer>
+</main>
+<script>
+  // Copy button
+  const copy = document.getElementById('copy');
+  copy.addEventListener('click', async () => {
+    const link = document.getElementById('source-link').textContent.trim();
+    try { await navigator.clipboard.writeText(link); copy.textContent = 'Copied'; }
+    catch (_) { const r = document.createRange(); r.selectNodeContents(document.getElementById('source-link')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); copy.textContent = 'Press Ctrl+C'; }
+    setTimeout(() => { copy.textContent = 'Copy link'; }, 2000);
+  });
+
+  // Refresh names and versions from index.json, so the page follows the catalogue.
+  const blurbs = {
+    'xodayx-internet-archive-audio': ['Audio · audiobooks, poetry and old-time radio', "About 6,400 public-domain and Creative Commons recordings from the Internet Archive, with each item's license shown."],
+    'xodayx-project-gutenberg': ['Text · ebooks', 'Over 75,000 free ebooks from Project Gutenberg, split into chapters for easy reading.'],
+  };
+  const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  fetch('index.json', { cache: 'no-cache' }).then((r) => r.json()).then((index) => {
+    const list = index.modules.filter((m) => m.status === 'active').sort((a, b) => (a.sortPriority || 99) - (b.sortPriority || 99));
+    if (!list.length) return;
+    const box = document.getElementById('modules');
+    box.replaceChildren(...list.map((m) => {
+      const slug = m.manifest.path.split('/')[1];
+      const [kind, text] = blurbs[m.id] || [m.contentType, ''];
+      return el('article', { className: 'module' },
+        el('img', { src: m.icon ? m.icon.path : '', alt: '' }),
+        el('div', {},
+          el('h3', { textContent: m.name.replace(/\s*\(Community\)$/, '') }),
+          el('p', { className: 'meta', textContent: kind + ' · v' + m.version }),
+          ...(text ? [el('p', { textContent: text })] : []),
+          el('a', { href: 'https://github.com/xOdayx/synthetiq-modules/tree/main/modules/' + slug, textContent: 'Details' })));
+    }));
+  }).catch(() => {});
+</script>
+</body>
+</html>
