@@ -1,0 +1,48 @@
+{
+  "allowedHosts": [
+    "archive.org",
+    "*.archive.org"
+  ],
+  "attribution": {
+    "author": "xOdayx",
+    "authorizationURL": "https://archive.org/developers/",
+    "licenseName": "Public domain and Creative Commons recordings (license shown per item)",
+    "website": "https://archive.org"
+  },
+  "baseURL": "https://archive.org",
+  "capabilities": [
+    "search",
+    "details",
+    "chapters",
+    "audio",
+    "discovery"
+  ],
+  "contentRating": "safe",
+  "contentType": "audio",
+  "contractVersion": 1,
+  "entry": {
+    "path": "modules/internet-archive-audio/index.js",
+    "sha256": "d01c079a110457cf06199da8d40a25d65ba48ca5ca4a4892dc60e1a69e930351"
+  },
+  "familyID": "xodayx-internet-archive-audio",
+  "icon": {
+    "path": "modules/internet-archive-audio/icon.png",
+    "sha256": "28241cef8f6317cbfaf6beb937346b490400d1c713b754cf96da8bc62dd88ed0"
+  },
+  "id": "xodayx-internet-archive-audio",
+  "language": "multi",
+  "legacyIDs": [],
+  "limits": {
+    "cacheTTLSeconds": 900,
+    "maxConcurrentRequests": 2,
+    "maxResponseBytes": 8388608,
+    "maxScriptBytes": 524288,
+    "timeoutMilliseconds": 30000
+  },
+  "minimumAppVersion": "2.5.55",
+  "name": "Internet Archive Audio (Community)",
+  "releaseTrack": "beta",
+  "status": "active",
+  "universalLink": "https://github.com/xOdayx/synthetiq-modules/tree/main/modules/internet-archive-audio",
+  "version": "0.1.0"
+}

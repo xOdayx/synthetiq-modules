@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "modules": [
+    {
+      "contentRating": "safe",
+      "contentType": "audio",
+      "familyID": "xodayx-internet-archive-audio",
+      "icon": {
+        "path": "modules/internet-archive-audio/icon.png",
+        "sha256": "28241cef8f6317cbfaf6beb937346b490400d1c713b754cf96da8bc62dd88ed0"
+      },
+      "id": "xodayx-internet-archive-audio",
+      "language": "multi",
+      "manifest": {
+        "path": "modules/internet-archive-audio/manifest.json",
+        "sha256": "2e9564c6e1dd134ffb5a4e0a79d51782ccdefbada6c07f1c26fb78e4f0dde6bd"
+      },
+      "name": "Internet Archive Audio (Community)",
+      "releaseTrack": "beta",
+      "status": "active",
+      "version": "0.1.0",
+      "sortPriority": 1
+    }
+  ],
+  "repository": {
+    "homepage": "https://github.com/xOdayx/synthetiq-modules",
+    "id": "xodayx.synthetiq-modules",
+    "name": "xOdayx Community Modules",
+    "owner": "xOdayx",
+    "universalLink": "https://github.com/xOdayx/synthetiq-modules"
+  },
+  "schemaVersion": 1
+}
