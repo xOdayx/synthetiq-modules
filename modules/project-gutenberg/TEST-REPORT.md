@@ -16,7 +16,7 @@ Date: 2026-12-10. Minimum app version: Synthetiq Books 1.0.0 (same as the offici
 | Module running against live gutenberg.org (in a desktop browser, with a plain `fetch` bridge) | PASS: search with paging, both home feeds, details, and chapters plus text for Tom Sawyer, Pride and Prejudice and Frankenstein |
 | Chapter splitting on real books | PASS: Moby Dick (135 chapters and epilogue), War and Peace (book and chapter headings), Romeo and Juliet (acts), Frankenstein (letters and chapters), The Raven (no headings, one section) |
 | Native Books validator | UNVERIFIED, tool not available |
-| Install and reading in Synthetiq Books | UNVERIFIED |
+| Install and reading in Synthetiq Books | PASS (checked by the maintainer on a phone, 2026-12-10) |
 
 ## Known limits
 - Chapter detection is a heuristic. Unusual layouts can give extra short
