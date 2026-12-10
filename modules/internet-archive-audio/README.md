@@ -5,8 +5,8 @@ Internet Archive in Synthetiq Books. Each audio file plays as its own track.
 
 | | |
 |---|---|
-| Version | 0.1.0 (beta) |
-| Type | audio (Synthetiq Books 2.5.55 or later) |
+| Version | 0.1.1 (beta) |
+| Type | audio (Synthetiq Books 1.7.0 or later, same as the official audio sources) |
 | Module ID | `xodayx-internet-archive-audio` (community ID, not assigned by Synthetiq) |
 | Status | Testing, not released |
 

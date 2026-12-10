@@ -1,11 +1,11 @@
-# Test report: Internet Archive Audio (Community) 0.1.0
+# Test report: Internet Archive Audio (Community) 0.1.1
 
-Date: 2026-12-10. Minimum app version: Synthetiq Books 2.5.55.
+Date: 2026-12-10. Minimum app version: Synthetiq Books 1.7.0 (lowered from 2.5.55 in 0.1.1 to match the official audio sources).
 
 | File | SHA-256 |
 |---|---|
 | index.js | `d01c079a110457cf06199da8d40a25d65ba48ca5ca4a4892dc60e1a69e930351` |
-| manifest.json | `2e9564c6e1dd134ffb5a4e0a79d51782ccdefbada6c07f1c26fb78e4f0dde6bd` |
+| manifest.json | `f8855f801c7b9f392975415a536f30267f536cb1dda0180ee219417d2cdc1cbb` |
 
 | Stage | Result |
 |---|---|

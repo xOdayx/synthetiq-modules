@@ -39,10 +39,10 @@
     "maxScriptBytes": 524288,
     "timeoutMilliseconds": 30000
   },
-  "minimumAppVersion": "2.5.55",
+  "minimumAppVersion": "1.7.0",
   "name": "Internet Archive Audio (Community)",
   "releaseTrack": "beta",
   "status": "active",
   "universalLink": "https://github.com/xOdayx/synthetiq-modules/tree/main/modules/internet-archive-audio",
-  "version": "0.1.0"
+  "version": "0.1.1"
 }

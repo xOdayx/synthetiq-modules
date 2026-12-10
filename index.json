@@ -13,12 +13,12 @@
       "language": "multi",
       "manifest": {
         "path": "modules/internet-archive-audio/manifest.json",
-        "sha256": "2e9564c6e1dd134ffb5a4e0a79d51782ccdefbada6c07f1c26fb78e4f0dde6bd"
+        "sha256": "f8855f801c7b9f392975415a536f30267f536cb1dda0180ee219417d2cdc1cbb"
       },
       "name": "Internet Archive Audio (Community)",
       "releaseTrack": "beta",
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "sortPriority": 1
     }
   ],
